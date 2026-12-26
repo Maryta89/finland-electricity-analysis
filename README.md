@@ -50,7 +50,7 @@ Summer: highest at 20:00 (52.3), lowest at 03:00 (23.8).
 ### 4. Are weekends cheaper?
 Yes. At 09:00 the average was 91.1 on weekdays and 38.0 on weekends.
 
-![Weekend price](images/03_price_weekday_weekend.png)
+![Weekend price](03_price_weekday_weekend.png)
 
 ### 5. How does consumption differ on weekends?
 The largest gap was in the morning. At 07:00, weekday consumption
