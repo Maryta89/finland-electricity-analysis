@@ -3,7 +3,7 @@
 Exploring how temperature, time of day and weekends relate to
 electricity price and consumption.
 
-**Tools:** Python, pandas, SQL (SQLite), matplotlib
+**Tools:** Python, pandas, SQL (SQLite), matplotlib   
 
 ## Price    
 
