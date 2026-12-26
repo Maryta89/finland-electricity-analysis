@@ -1,7 +1,7 @@
 # Electricity Price and Consumption in Finland (Dec 2025 – Nov 2026)    
 
 Exploring how temperature, time of day and weekends relate to
-electricity price and consumption.
+electricity price and consumption.     
 
 **Tools:** Python, pandas, SQL (SQLite), matplotlib   
 
