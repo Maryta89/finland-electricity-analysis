@@ -5,8 +5,8 @@ electricity price and consumption.
 
 **Tools:** Python, pandas, SQL (SQLite), matplotlib
 
-![Price by month](images/01_price_by_month.png)
-![Consumption and temperature](images/05_consumption_temperature.png)
+![Price by month](01_price_by_month.png)
+![Consumption and temperature](05_consumption_temperature.png)
 
 ## Key findings
 - Price and temperature were negatively correlated (about -0.46; -0.17 without Jan–Feb).
