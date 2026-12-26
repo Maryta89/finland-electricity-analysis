@@ -5,7 +5,7 @@ electricity price and consumption.
 
 **Tools:** Python, pandas, SQL (SQLite), matplotlib
 
-## Price
+## Price    
 
 ![Price by month](01_price_by_month.png)
 February was the most expensive month and July the cheapest.
