@@ -3,7 +3,7 @@
 ## Overview  
 This project explores how temperature, season, time of day and weekends    
 relate to electricity price and consumption in Finland, using one year
-of open data. Prices are wholesale day-ahead prices in EUR/MWh.
+of open data. Prices are wholesale day-ahead prices in EUR/MWh.    
 
 ## Questions
 1. Which months were the most and least expensive?
