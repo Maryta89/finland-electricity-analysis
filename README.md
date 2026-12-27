@@ -1,7 +1,7 @@
 # Electricity Price and Consumption in Finland (Dec 2025 – Nov 2026)
 
 ## Overview  
-This project explores how temperature, season, time of day and weekends
+This project explores how temperature, season, time of day and weekends    
 relate to electricity price and consumption in Finland, using one year
 of open data. Prices are wholesale day-ahead prices in EUR/MWh.
 
