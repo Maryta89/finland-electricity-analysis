@@ -11,7 +11,7 @@ of open data. Prices are wholesale day-ahead prices in EUR/MWh.
 3. Which hours are the most expensive?
 4. Are weekends cheaper?
 5. How does consumption differ on weekends?
-6. How does consumption change through the year?
+6. How does consumption change through the year?    
 7. How much do temperature and weekends explain?
 8. Did consumption drop during the July holidays?
 9. Does foreign tourism affect consumption?
