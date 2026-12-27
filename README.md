@@ -7,7 +7,7 @@ of open data. Prices are wholesale day-ahead prices in EUR/MWh.
 
 ## Questions
 1. Which months were the most and least expensive?
-2. Is colder weather linked to higher prices?
+2. Is colder weather linked to higher prices?   
 3. Which hours are the most expensive?
 4. Are weekends cheaper?
 5. How does consumption differ on weekends?
